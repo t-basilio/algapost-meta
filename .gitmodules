@@ -1,0 +1,6 @@
+[submodule "microservices/post-service"]
+	path = microservices/post-service
+	url = git@github.com:t-basilio/algapost-post-service.git
+[submodule "microservices/textprocessor-service"]
+	path = microservices/textprocessor-service
+	url = git@github.com:t-basilio/algapost-textprocessor-service.git
